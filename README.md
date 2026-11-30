@@ -43,3 +43,25 @@ Online Retail dataset from the UCI Machine Learning Repository.
 ## Project Status
 
 Python analysis and Power BI dashboard completed. Further improvements may include additional SQL analysis and business recommendations.
+
+## Business Insights & Recommendations
+
+### 1. Sales Performance
+**Insight:** November 2011 recorded the highest monthly revenue at approximately £1.50 million, indicating a strong increase in sales toward the end of the year.
+
+**Recommendation:** Review sales activities and purchasing patterns during this period to identify opportunities for future seasonal campaigns.
+
+### 2. Geographic Revenue Distribution
+**Insight:** The United Kingdom generated approximately £8.75 million in revenue, making it the largest market by a substantial margin.
+
+**Recommendation:** Maintain strong customer relationships in the UK while exploring opportunities to expand into other markets, such as the Netherlands.
+
+### 3. Customer Segmentation
+**Insight:** Champions represented 21.73% of customers (942 out of 4,335) and generated approximately £5.66 million in revenue, highlighting their importance to the business.
+
+**Recommendation:** Focus on customer retention through personalized offers, loyalty programs, and exclusive promotions for high-value customers.
+
+### 4. Product Performance
+**Insight:** REGENCY CAKESTAND 3 TIER was the top product by revenue, while PAPER CRAFT, LITTLE BIRDIE recorded the highest sales quantity.
+
+**Recommendation:** Use product-level performance to support inventory planning, product promotions, and cross-selling strategies.
