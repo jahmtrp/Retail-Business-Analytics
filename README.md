@@ -42,8 +42,7 @@ Online Retail dataset from the UCI Machine Learning Repository.
 
 ## Project Status
 
-Python analysis and Power BI dashboard completed. Further improvements may include additional SQL analysis and business recommendations.
-
+Python data cleaning and analysis, Power BI dashboard, and business insights and recommendations have been completed. Future improvements may include SQL analysis.
 ## Business Insights & Recommendations
 
 ### 1. Sales Performance
